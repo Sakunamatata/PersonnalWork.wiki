@@ -1,4 +1,4 @@
-Welcome to the SofidelWork wiki!
+Welcome to the wiki!
 
 Please read it before Trying to use powershell GUI
 
